@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "kota": "Mondstadt",
+    "archon": "Venti",
+    "umur": 2600
+  },
+  {
+    "id": 2,
+    "kota": "Liyue",
+    "archon": "Zhongli",
+    "umur": 6000
+  },
+  {
+    "id": 3,
+    "kota": "Inazuma",
+    "archon": "Raiden Shogun",
+    "umur": 500
+  },
+  {
+    "id": 4,
+    "kota": "Sumeru",
+    "archon": "Nahida",
+    "umur": 500
+  },
+  {
+    "id": 5,
+    "kota": "Fontaine",
+    "archon": "Furina",
+    "umur": 500
+  },
+  {
+    "id": 6,
+    "kota": "Natlan",
+    "archon": "Mavuika",
+    "umur": 500
+  },
+  {
+    "id": 7,
+    "kota": "Nod-Krai",
+    "archon": "Columbina",
+    "umur": 500
+  }
+]
